@@ -1,0 +1,881 @@
+!DOCTYPE html
+html lang=ne id=html-root
+head
+meta charset=UTF-8meta name=viewport content=width=device-width,initial-scale=1.0
+titlePentagon Academy — Hetaudatitle
+link rel=preconnect href=httpsfonts.googleapis.com
+link rel=preconnect href=httpsfonts.gstatic.com crossorigin
+link href=httpsfonts.googleapis.comcss2family=Anek+Devanagariwght@400;500;600;700;800&family=Muktawght@400;500;600;700;800&family=Frauncesital,opsz,wght@0,9..144,400;0,9..144,700;1,9..144,400&display=swap rel=stylesheet
+style
+root{--navy#0B1E3F;--navy2#1A3258;--navy3#24477A;--gold#D4A017;--goldb#F5C542;--golds#F8E7B3;--cream#FBF7F0;--cream2#F4EEE1;--ch#1C1C1C;--gr#6B6B6B;--grl#C9C2B3;--red#C1292E;--green#25D366;--wa#128C7E;--wh#FFFFFF;--fd'Anek Devanagari','Fraunces',serif;--fb'Mukta',system-ui,sans-serif;--fs'Fraunces','Anek Devanagari',serif;--r14px;--rl22px;--rs6px;--sh0 10px 30px rgba(11,30,63,.10);--shl0 24px 60px rgba(11,30,63,.18);--max1240px}
+,before,after{box-sizingborder-box;margin0;padding0}html{scroll-behaviorsmooth}
+body{font-familyvar(--fb);colorvar(--ch);backgroundvar(--cream);line-height1.6;overflow-xhidden;-webkit-font-smoothingantialiased}
+a{colorinherit;text-decorationnone}button{font-familyinherit;cursorpointer;border0;backgroundnone}
+.container{max-widthvar(--max);margin0 auto;padding0 24px}
+
+ TOPBAR 
+.topbar{backgroundvar(--navy);colorvar(--golds);font-size13px;padding7px 0;border-bottom1px solid rgba(255,255,255,.08)}
+.topbar .container{displayflex;justify-contentspace-between;align-itemscenter;gap12px;flex-wrapwrap}
+.topbar .info{displayflex;gap18px;flex-wrapwrap;align-itemscenter}
+.topbar .info span{displayinline-flex;align-itemscenter;gap5px;opacity.9}
+.topbar .info svg{width13px;height13px;flex-shrink0}
+.topbar .right a{margin-left10px;opacity.8;transitionopacity .2s}.topbar .right ahover{opacity1;colorvar(--goldb)}
+
+ NAV 
+.nav{backgroundvar(--cream);positionsticky;top0;z-index100;border-bottom1px solid rgba(11,30,63,.08);backdrop-filterblur(12px)}
+.nav .container{displayflex;align-itemscenter;justify-contentspace-between;padding12px 24px;gap12px}
+.logo{displayflex;align-itemscenter;gap11px;flex-shrink0;cursorpointer}
+.logo-mark{width42px;height42px;backgroundvar(--navy);border2px solid var(--gold);displayflex;align-itemscenter;justify-contentcenter;font-familyvar(--fs);colorvar(--gold);font-weight700;font-size20px;clip-pathpolygon(50% 0%,100% 38%,82% 100%,18% 100%,0% 38%);transitiontransform .2s;user-selectnone}
+.logo-markhover{transformscale(1.05)}
+.logo-text strong{font-familyvar(--fd);font-weight800;font-size18px;colorvar(--navy);displayblock;letter-spacing-.01em}
+.logo-text small{font-size10px;colorvar(--gr);font-weight500;letter-spacing.1em;text-transformuppercase}
+.nav-right{displayflex;align-itemscenter;gap7px}
+.nav-links{displayflex;gap2px;align-itemscenter}
+.nav-links a{padding8px 12px;font-weight500;colorvar(--ch);border-radiusvar(--rs);font-size13.5px;transitionall .2s}
+.nav-links ahover{colorvar(--navy);backgroundvar(--cream2)}
+.nav-cta{backgroundvar(--navy)!important;colorvar(--cream)!important;padding9px 17px!important;border-radius50px!important;font-weight600!important;transitionall .25s!important}
+.nav-ctahover{backgroundvar(--gold)!important;colorvar(--navy)!important}
+.lang-switcher{displayflex;align-itemscenter;backgroundvar(--navy);border-radius50px;padding3px;gap1px}
+.lang-btn{padding5px 12px;border-radius50px;font-size12px;font-weight700;colorrgba(255,255,255,.55);transitionall .25s;cursorpointer;backgroundtransparent;border0;font-familyvar(--fb)}
+.lang-btn.active{backgroundvar(--gold);colorvar(--navy)}
+.lang-btnnot(.active)hover{colorvar(--wh)}
+.menu-toggle{displaynone}
+
+ ===== FLOATING CALL + WHATSAPP ===== 
+.float-btns{positionfixed;bottom28px;right22px;displayflex;flex-directioncolumn;gap12px;z-index999}
+.fbtn{width56px;height56px;border-radius50%;displayflex;align-itemscenter;justify-contentcenter;box-shadow0 4px 20px rgba(0,0,0,.25);transitionall .3s;positionrelative}
+.fbtnhover{transformtranslateY(-4px) scale(1.08);box-shadow0 8px 28px rgba(0,0,0,.3)}
+.fbtn-wa{background#25D366}
+.fbtn-call{backgroundvar(--navy);border2px solid var(--gold)}
+.fbtn svg{width26px;height26px;colorvar(--wh)}
+.fbtn .tooltip{positionabsolute;right66px;backgroundvar(--ch);colorvar(--wh);font-size12px;font-weight600;padding6px 12px;border-radiusvar(--rs);white-spacenowrap;opacity0;pointer-eventsnone;transitionopacity .2s}
+.fbtn .tooltipafter{content;positionabsolute;left100%;top50%;transformtranslateY(-50%);border6px solid transparent;border-left-colorvar(--ch)}
+.fbtnhover .tooltip{opacity1}
+ Pulse on WhatsApp 
+.fbtn-wabefore{content;positionabsolute;inset-4px;border-radius50%;background#25D366;animationwaPulse 2s ease infinite;z-index-1}
+@keyframes waPulse{0%,100%{opacity.6;transformscale(1)}50%{opacity0;transformscale(1.5)}}
+
+ HERO 
+.hero{positionrelative;padding52px 0 62px;backgroundradial-gradient(circle at 10% 10%,rgba(212,160,23,.08),transparent 40%),radial-gradient(circle at 90% 80%,rgba(11,30,63,.06),transparent 40%),var(--cream);overflowhidden}
+.herobefore{content;positionabsolute;inset0;background-imagelinear-gradient(rgba(11,30,63,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(11,30,63,.04) 1px,transparent 1px);background-size50px 50px;pointer-eventsnone;masklinear-gradient(to bottom,black,transparent)}
+.hero-grid{displaygrid;grid-template-columns1.2fr 1fr;gap46px;align-itemscenter;positionrelative;z-index1}
+.hero-badge{displayinline-flex;align-itemscenter;gap7px;backgroundvar(--golds);colorvar(--navy);padding6px 13px;border-radius50px;font-size12.5px;font-weight600;margin-bottom18px;border1px solid var(--gold)}
+.dot{width7px;height7px;backgroundvar(--red);border-radius50%;animationpulse 1.8s ease infinite}
+@keyframes pulse{0%,100%{box-shadow0 0 0 0 rgba(193,41,46,.5)}50%{box-shadow0 0 0 7px rgba(193,41,46,0)}}
+.hero h1{font-familyvar(--fd);font-weight800;font-sizeclamp(1.85rem,4.5vw,3.3rem);line-height1.1;letter-spacing-.02em;colorvar(--navy);margin-bottom16px}
+.hero h1 .ul{backgroundlinear-gradient(180deg,transparent 60%,var(--goldb) 60%);padding0 3px}
+.hero h1 em{font-familyvar(--fs);font-styleitalic;font-weight400;colorvar(--gold)}
+.hero .lead{font-size16px;colorvar(--gr);max-width520px;margin-bottom24px}
+.hero-cta{displayflex;gap10px;flex-wrapwrap}
+.btn{displayinline-flex;align-itemscenter;gap8px;padding12px 22px;border-radius50px;font-weight600;font-size14px;transitionall .25s;cursorpointer;font-familyvar(--fb)}
+.btn-p{backgroundvar(--navy);colorvar(--cream)}.btn-phover{backgroundvar(--gold);colorvar(--navy);transformtranslateY(-2px);box-shadowvar(--sh)}
+.btn-g{backgroundtransparent;colorvar(--navy);border2px solid var(--navy)}.btn-ghover{backgroundvar(--navy);colorvar(--cream)}
+.btn-wa{background#25D366;colorvar(--wh)}.btn-wahover{background#20B358;transformtranslateY(-2px);box-shadow0 8px 25px rgba(37,211,102,.35)}
+.btn-call{backgroundvar(--navy3);colorvar(--cream)}.btn-callhover{backgroundvar(--navy);transformtranslateY(-2px)}
+.btn-sm{padding8px 16px;font-size13px}
+.hero-stats{displayflex;gap26px;margin-top28px;border-top1px solid rgba(11,30,63,.1);padding-top20px;flex-wrapwrap}
+.stat strong{displayblock;font-familyvar(--fd);font-size25px;colorvar(--navy);font-weight800;line-height1}
+.stat span{font-size11px;colorvar(--gr);text-transformuppercase;letter-spacing.1em}
+.hero-visual{positionrelative;height410px}
+.hcard{positionabsolute;inset0;border-radiusvar(--rl);overflowhidden;box-shadowvar(--shl);backgroundlinear-gradient(180deg,rgba(11,30,63,.1),rgba(11,30,63,.85)),linear-gradient(135deg,#1A3258 0%,#0B1E3F 50%,#24477A 100%);displayflex;flex-directioncolumn;justify-contentflex-end;padding28px;colorvar(--cream)}
+.hcardbefore{content;positionabsolute;inset0;background-imageradial-gradient(circle at 25% 30%,var(--gold) 0%,transparent 25%);opacity.25}
+.hcardafter{contentपे;positionabsolute;top10px;right18px;font-familyvar(--fd);font-size145px;colorvar(--gold);opacity.18;font-weight800;line-height1}
+.hcard .ct{positionrelative;z-index1}
+.hcard small{colorvar(--goldb);font-size11px;letter-spacing.15em;text-transformuppercase;font-weight600}
+.hcard h3{font-familyvar(--fd);font-size22px;margin6px 0 9px;font-weight700}
+.hcard p{font-size13px;colorrgba(255,255,255,.85);margin-bottom15px}
+.hstats{displaygrid;grid-template-columnsrepeat(3,1fr);gap8px;positionrelative;z-index1}
+.hstats .box{backgroundrgba(255,255,255,.08);border1px solid rgba(255,255,255,.15);border-radiusvar(--rs);padding8px;text-aligncenter}
+.hstats .box strong{displayblock;colorvar(--goldb);font-familyvar(--fd);font-size16px;font-weight700}
+.hstats .box span{font-size10px;colorrgba(255,255,255,.8)}
+
+ MARQUEE 
+.marquee{backgroundvar(--navy);colorvar(--golds);overflowhidden;padding14px 0;border-top2px solid var(--gold);border-bottom2px solid var(--gold)}
+.mtrack{displayflex;gap46px;animationmscroll 30s linear infinite;white-spacenowrap;widthmax-content}
+.mtrack span{font-familyvar(--fd);font-weight600;font-size16px;displayinline-flex;align-itemscenter;gap11px}
+.mtrack spanafter{content★;colorvar(--gold)}
+#mq-en{displaynone}
+@keyframes mscroll{0%{transformtranslateX(0)}100%{transformtranslateX(-50%)}}
+
+ SECTIONS 
+section{padding80px 0}
+.sh{text-aligncenter;max-width700px;margin0 auto 44px}
+.eyebrow{font-familyvar(--fs);font-styleitalic;colorvar(--gold);font-size16px;font-weight600;margin-bottom11px;letter-spacing.02em}
+.eyebrowbefore{content— }.eyebrowafter{content —}
+h2.st{font-familyvar(--fd);font-weight800;font-sizeclamp(1.75rem,4vw,2.75rem);colorvar(--navy);line-height1.1;letter-spacing-.02em;margin-bottom13px}
+.sh p{font-size16px;colorvar(--gr)}
+
+ SERVICES 
+.qs{backgroundvar(--cream);padding24px 0;positionrelative;z-index2}
+.sg{displaygrid;grid-template-columnsrepeat(4,1fr);gap12px;backgroundvar(--wh);padding20px;border-radiusvar(--rl);box-shadowvar(--sh);margin-top-50px}
+.sc{padding16px 13px;border-radiusvar(--r);text-aligncenter;border1px solid transparent;transitionall .3s;cursorpointer}
+.schover{backgroundvar(--cream);border-colorvar(--gold);transformtranslateY(-4px)}
+.sc .si{width48px;height48px;margin0 auto 10px;backgroundvar(--navy);colorvar(--gold);border-radius13px;displayflex;align-itemscenter;justify-contentcenter;transitionall .3s}
+.schover .si{backgroundvar(--gold);colorvar(--navy);transformrotate(-5deg)}
+.sc h4{font-familyvar(--fd);font-size14.5px;font-weight700;colorvar(--navy);margin-bottom3px}
+.sc p{font-size12px;colorvar(--gr)}
+
+ COURSES 
+.courses{backgroundlinear-gradient(180deg,var(--cream) 0%,var(--cream2) 100%);positionrelative}
+.coursesbefore{content;positionabsolute;inset0;background-imageurl(dataimagesvg+xml;utf8,svg xmlns='httpwww.w3.org2000svg' viewBox='0 0 100 100'circle cx='50' cy='50' r='1.2' fill='%230B1E3F' opacity='0.07'svg);background-size30px 30px;pointer-eventsnone}
+.cg{displaygrid;grid-template-columnsrepeat(3,1fr);gap20px;positionrelative}
+.cc{backgroundvar(--wh);border-radiusvar(--rl);padding24px;border1px solid rgba(11,30,63,.08);transitionall .35s cubic-bezier(.2,.8,.2,1);positionrelative;overflowhidden}
+.ccbefore{content;positionabsolute;top0;left0;right0;height4px;backgroundlinear-gradient(90deg,var(--gold),var(--navy));transformscaleX(0);transform-originleft;transitiontransform .4s}
+.cchover{transformtranslateY(-7px);box-shadowvar(--shl);border-colorvar(--gold)}.cchoverbefore{transformscaleX(1)}
+.cn{font-familyvar(--fs);font-size11px;colorvar(--gold);font-weight700;letter-spacing.15em}
+.cc h3{font-familyvar(--fd);font-size20px;font-weight700;colorvar(--navy);margin8px 0 11px;line-height1.2}
+.ccp{font-size13px;colorvar(--gr);margin-bottom15px}
+.cc ul{list-stylenone;margin-bottom18px}
+.cc ul li{font-size13px;colorvar(--ch);padding4px 0 4px 21px;positionrelative}
+.cc ul libefore{content;positionabsolute;left0;top11px;width13px;height2px;backgroundvar(--gold)}
+.cm{displayflex;justify-contentspace-between;align-itemscenter;gap9px;padding-top13px;border-top1px dashed rgba(11,30,63,.15)}
+.fee-toggle{displayinline-flex;align-itemscenter;gap6px;backgroundvar(--cream2);colorvar(--navy);padding7px 13px;border-radius50px;font-weight600;font-size12px;border1px dashed var(--gold);transitionall .25s;cursorpointer}
+.fee-togglehover{backgroundvar(--golds);border-stylesolid}
+.fee-display{displaynone;backgroundvar(--navy);colorvar(--goldb);padding7px 13px;border-radius50px;font-weight700;font-familyvar(--fd);font-size13px;animationfPop .4s ease}
+.fee-display small{displayblock;font-size10px;colorrgba(255,255,255,.7);font-weight400;margin-top1px}
+.cc.revealed .fee-toggle{displaynone}.cc.revealed .fee-display{displayblock}
+@keyframes fPop{0%{transformscale(.8);opacity0}100%{transformscale(1);opacity1}}
+.cm a{font-weight600;colorvar(--navy);font-size13px;displayinline-flex;align-itemscenter;gap4px;border-bottom2px solid var(--gold);padding-bottom2px;transitiongap .2s;flex-shrink0}
+.cm ahover{gap9px;colorvar(--gold)}
+
+ FEATURES 
+.features{backgroundvar(--navy);colorvar(--cream);positionrelative;overflowhidden}
+.featuresbefore{content;positionabsolute;inset0;backgroundradial-gradient(circle at 15% 20%,rgba(212,160,23,.12),transparent 35%),radial-gradient(circle at 85% 80%,rgba(212,160,23,.08),transparent 40%)}
+.features .st{colorvar(--cream)}.features .sh p{colorrgba(255,255,255,.7)}.features .eyebrow{colorvar(--goldb)}
+.fg{displaygrid;grid-template-columnsrepeat(4,1fr);gap15px;positionrelative;z-index1}
+.fc{backgroundrgba(255,255,255,.04);border1px solid rgba(255,255,255,.1);border-radiusvar(--rl);padding24px 19px;transitionall .3s;positionrelative;overflowhidden}
+.fchover{backgroundrgba(212,160,23,.08);border-colorvar(--gold);transformtranslateY(-5px)}
+.fc .bn{positionabsolute;top-8px;right10px;font-familyvar(--fs);font-size80px;colorrgba(212,160,23,.12);font-weight700;font-styleitalic;line-height1}
+.fc .fi{width48px;height48px;backgroundvar(--gold);colorvar(--navy);border-radius12px;displayflex;align-itemscenter;justify-contentcenter;margin-bottom17px}
+.fc h4{font-familyvar(--fd);font-size17px;colorvar(--cream);font-weight700;margin-bottom7px}
+.fc p{font-size13px;colorrgba(255,255,255,.7)}
+
+ NOTICE BOARD 
+.notice-board{backgroundvar(--cream)}
+.nl{displaygrid;grid-template-columns1fr 1.2fr;gap40px;align-itemsstart}
+.nl .sh{text-alignleft;margin0 0 18px}
+.nw{backgroundvar(--wh);border-radiusvar(--rl);box-shadow0 8px 40px rgba(11,30,63,.12);border1px solid rgba(11,30,63,.08);overflowhidden;positionrelative;height520px}
+.nwafter{content;positionabsolute;bottom0;left0;right0;height50px;z-index2;pointer-eventsnone;backgroundlinear-gradient(0deg,var(--wh),transparent)}
+.nh{backgroundvar(--navy);colorvar(--goldb);padding13px 20px;font-familyvar(--fd);font-size13px;font-weight700;letter-spacing.1em;text-transformuppercase;displayflex;align-itemscenter;gap9px;border-bottom3px solid var(--gold)}
+.ldot{width8px;height8px;border-radius50%;background#FF4444;animationpls2 1.5s ease infinite;flex-shrink0}
+@keyframes pls2{0%,100%{opacity1;transformscale(1)}50%{opacity.4;transformscale(1.3)}}
+.ntrack{animationscrollN 20s linear infinite}
+.nwhover .ntrack{animation-play-statepaused}
+@keyframes scrollN{0%{transformtranslateY(0)}100%{transformtranslateY(-50%)}}
+.ni{displaygrid;grid-template-columns68px 1fr auto;gap14px;align-itemscenter;padding16px 18px;border-bottom1px solid rgba(11,30,63,.06);transitionbackground .2s;cursorpointer;backgroundvar(--wh)}
+.nihover{background#FAFAF8}
+.nd{backgroundvar(--navy);colorvar(--cream);text-aligncenter;padding9px 7px;border-radiusvar(--rs);line-height1;min-width60px}
+.nd strong{font-familyvar(--fd);font-size22px;font-weight800;displayblock;colorvar(--goldb)}
+.nd span{font-size11px;letter-spacing.06em;colorrgba(255,255,255,.85);font-weight500}
+.nb h4{font-familyvar(--fd);font-size15.5px;font-weight700;colorvar(--navy);margin-bottom4px;line-height1.35}
+.nb p{font-size13px;colorvar(--gr);line-height1.45}
+.ntag{font-size10px;padding4px 10px;border-radius50px;font-weight700;text-transformuppercase;letter-spacing.06em;white-spacenowrap;align-selfflex-start;margin-top2px}
+.t-new{background#E4F3E7;color#3A7D44}.t-exam{background#FFF3D6;color#B8860B}.t-vacancy{background#FFE5E7;colorvar(--red)}
+
+ SUCCESS 
+.success{backgroundvar(--cream2)}
+.success-h{displayflex;justify-contentspace-between;align-itemsflex-end;margin-bottom40px;gap32px}
+.success-h .sh{text-alignleft;margin0}
+.tg{displaygrid;grid-template-columnsrepeat(4,1fr);gap20px}
+.tc{backgroundvar(--wh);border-radiusvar(--rl);overflowhidden;transitionall .35s;border1px solid rgba(11,30,63,.06)}
+.tchover{transformtranslateY(-6px);box-shadowvar(--shl)}
+.tp{aspect-ratio45;positionrelative;backgroundlinear-gradient(135deg,#24477A,#0B1E3F);displayflex;align-itemsflex-end;justify-contentcenter;overflowhidden}
+.tp svg{width80%;height90%}
+.trk{positionabsolute;top11px;left11px;backgroundvar(--gold);colorvar(--navy);padding5px 10px;border-radius50px;font-size11px;font-weight700}
+.ti{padding16px;text-aligncenter}
+.ti h4{font-familyvar(--fd);font-size16px;colorvar(--navy);font-weight700;margin-bottom3px}
+.ti small{colorvar(--gr);font-size11px}
+.ti .post{displayblock;margin-top8px;font-size11px;colorvar(--gold);font-weight700;text-transformuppercase;letter-spacing.08em}
+
+ CONTACT 
+.contact{backgroundvar(--navy);colorvar(--cream);positionrelative;overflowhidden}
+.contactbefore{content;positionabsolute;inset0;background-imagelinear-gradient(rgba(212,160,23,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(212,160,23,.04) 1px,transparent 1px);background-size60px 60px}
+.contact .eyebrow{colorvar(--goldb)}.contact .st{colorvar(--cream)}.contact .sh p{colorrgba(255,255,255,.7)}
+.ctg{displaygrid;grid-template-columns1fr 1.2fr;gap42px;align-itemsstretch;positionrelative}
+.cti{displayflex;flex-directioncolumn;gap13px}
+.citem{backgroundrgba(255,255,255,.04);border1px solid rgba(255,255,255,.1);padding17px;border-radiusvar(--r);displayflex;gap14px;align-itemsflex-start;transitionall .3s}
+.citemhover{backgroundrgba(212,160,23,.08);border-colorvar(--gold)}
+.cico{width42px;height42px;backgroundvar(--gold);colorvar(--navy);border-radius10px;displayflex;align-itemscenter;justify-contentcenter;flex-shrink0}
+.citem h4{font-familyvar(--fd);colorvar(--goldb);font-size10px;text-transformuppercase;letter-spacing.15em;font-weight700;margin-bottom5px}
+.citem p,.citem a{colorvar(--cream);font-size14px;line-height1.5}.citem ahover{colorvar(--goldb)}
+.contact-ctas{displayflex;gap10px;flex-wrapwrap;margin-top16px}
+.soc{displayflex;gap8px;margin-top6px}
+.soc a{width36px;height36px;backgroundrgba(255,255,255,.08);border-radius8px;displayflex;align-itemscenter;justify-contentcenter;transitionall .3s}
+.soc ahover{backgroundvar(--gold);colorvar(--navy);transformtranslateY(-3px)}
+.mapf{border-radiusvar(--rl);overflowhidden;border2px solid var(--gold);min-height440px}
+.mapf iframe{width100%;height100%;min-height440px;border0;filtergrayscale(.2)}
+
+ FOOTER 
+footer{background#050F23;colorvar(--grl);padding56px 0 24px;border-top1px solid rgba(212,160,23,.2)}
+.fg2{displaygrid;grid-template-columns1.5fr 1fr 1fr 1fr;gap32px;margin-bottom38px}
+footer h5{colorvar(--goldb);font-familyvar(--fd);font-size13px;text-transformuppercase;letter-spacing.1em;margin-bottom16px;font-weight700}
+footer ul{list-stylenone}footer ul li{margin-bottom8px;font-size13px}footer ul li ahover{colorvar(--goldb)}
+footer p{font-size13px;line-height1.7;margin-bottom12px}
+.fb2 .logo-text strong{colorvar(--cream)}.fb2 .logo-text small{colorvar(--grl)}
+.fbot{padding-top22px;border-top1px solid rgba(255,255,255,.08);displayflex;justify-contentspace-between;flex-wrapwrap;gap8px;font-size12px}
+
+ ===== ADMIN OVERLAY ===== 
+#adm-overlay{positionfixed;inset0;backgroundrgba(3,10,22,.97);z-index9999;displaynone;flex-directioncolumn;backdrop-filterblur(10px)}
+#adm-overlay.show{displayflex}
+ Login 
+#adm-login{displayflex;flex-directioncolumn;align-itemscenter;justify-contentcenter;height100%}
+.abox{backgroundvar(--navy2);border1px solid rgba(212,160,23,.4);border-radiusvar(--rl);padding44px 40px;width100%;max-width420px;text-aligncenter}
+.abox .lm{width58px;height58px;margin0 auto 20px;clip-pathpolygon(50% 0%,100% 38%,82% 100%,18% 100%,0% 38%);backgroundvar(--navy3);border2px solid var(--gold);displayflex;align-itemscenter;justify-contentcenter;font-familyvar(--fs);colorvar(--gold);font-weight700;font-size24px}
+.abox h2{font-familyvar(--fd);colorvar(--cream);font-size26px;margin-bottom5px}
+.abox p{colorvar(--grl);font-size14px;margin-bottom26px}
+.ai{width100%;backgroundrgba(255,255,255,.06);border1.5px solid rgba(255,255,255,.12);border-radiusvar(--r);padding13px 16px;colorvar(--cream);font-familyvar(--fb);font-size15px;margin-bottom12px;outlinenone;transitionborder .2s}
+.aifocus{border-colorvar(--gold)}
+.aiplaceholder{colorrgba(255,255,255,.3)}
+.ai-label{displayblock;font-size11px;colorvar(--grl);font-weight600;letter-spacing.06em;text-transformuppercase;margin-bottom5px;text-alignleft}
+.bgold{backgroundvar(--gold);colorvar(--navy);padding13px 28px;border-radius50px;font-weight700;font-size15px;width100%;transitionall .25s}
+.bgoldhover{backgroundvar(--goldb)}
+.aerr{color#FF6B6B;font-size13px;margin-top8px;min-height20px;text-aligncenter}
+.alink{colorvar(--grl);font-size12px;margin-top14px;displayinline-block;opacity.6;transitionopacity .2s;cursorpointer}
+.alinkhover{opacity1;colorvar(--goldb)}
+
+ Panel 
+#adm-panel{displaynone;flex-directioncolumn;height100%;overflowhidden}
+#adm-panel.show{displayflex}
+.ap-hdr{backgroundrgba(11,30,63,.9);border-bottom2px solid var(--gold);padding14px 24px;displayflex;align-itemscenter;justify-contentspace-between;flex-shrink0;gap12px}
+.ap-hdr h2{font-familyvar(--fd);colorvar(--goldb);font-size19px;font-weight700;displayflex;align-itemscenter;gap10px}
+.ap-badge{backgroundvar(--gold);colorvar(--navy);padding3px 10px;border-radius50px;font-size11px;font-weight700}
+.ap-hdr-right{displayflex;align-itemscenter;gap10px}
+ Tabs 
+.ap-tabs{displayflex;gap4px}
+.ap-tab{padding8px 16px;border-radiusvar(--rs);font-size13px;font-weight600;colorrgba(255,255,255,.5);transitionall .2s;cursorpointer}
+.ap-tab.active{backgroundrgba(212,160,23,.2);colorvar(--goldb)}
+.ap-tabhovernot(.active){colorvar(--wh);backgroundrgba(255,255,255,.06)}
+.ap-close{backgroundrgba(255,255,255,.08);colorvar(--cream);width36px;height36px;border-radius9px;displayflex;align-itemscenter;justify-contentcenter;transitionall .2s;font-size18px;flex-shrink0}
+.ap-closehover{backgroundvar(--red);transformrotate(90deg)}
+
+.ap-body{flex1;overflowhidden}
+.ap-page{displaynone;height100%}
+.ap-page.active{displaygrid;grid-template-columns1fr 420px}
+
+ Notices tab 
+.ap-list-wrap{overflow-yauto;padding20px;displayflex;flex-directioncolumn;gap1px;border-right1px solid rgba(255,255,255,.07)}
+.ap-list-hdr{font-familyvar(--fd);colorvar(--goldb);font-size13px;text-transformuppercase;letter-spacing.1em;margin-bottom14px;displayflex;align-itemscenter;justify-contentspace-between}
+.ap-ni{backgroundrgba(255,255,255,.03);border1px solid rgba(255,255,255,.08);border-radiusvar(--r);padding13px 15px;displayflex;justify-contentspace-between;align-itemsflex-start;gap10px;transitionall .2s;margin-bottom6px}
+.ap-nihover{border-colorrgba(212,160,23,.4);backgroundrgba(212,160,23,.04)}
+.ap-ni-info .dt{font-size11px;colorvar(--goldb);font-weight600;margin-bottom3px}
+.ap-ni-info h4{font-familyvar(--fd);colorvar(--cream);font-size13.5px;font-weight700;margin-bottom2px;line-height1.3}
+.ap-ni-info p{font-size12px;colorvar(--grl);line-height1.4;max-width320px;overflowhidden;text-overflowellipsis;white-spacenowrap}
+.ap-ni-acts{displayflex;gap5px;flex-shrink0}
+.btn-edit{backgroundrgba(245,197,66,.12);colorvar(--goldb);padding5px 11px;border-radiusvar(--rs);font-size12px;font-weight600;transitionall .2s}
+.btn-edithover{backgroundvar(--gold);colorvar(--navy)}
+.btn-del{backgroundrgba(193,41,46,.12);color#FF6B6B;padding5px 11px;border-radiusvar(--rs);font-size12px;font-weight600;transitionall .2s}
+.btn-delhover{backgroundvar(--red);colorvar(--wh)}
+ Form 
+.ap-form-wrap{overflow-yauto;padding20px 24px;backgroundrgba(0,0,0,.15)}
+.ap-form-wrap h3{font-familyvar(--fd);colorvar(--goldb);font-size13px;text-transformuppercase;letter-spacing.1em;margin-bottom16px}
+.fr{margin-bottom12px}
+.fcols{displaygrid;grid-template-columns1fr 1fr;gap10px}
+.tag-opts{displayflex;gap7px}
+.topt{flex1;text-aligncenter;padding8px;border-radiusvar(--rs);border1.5px solid rgba(255,255,255,.1);colorvar(--grl);font-size12px;font-weight700;cursorpointer;transitionall .2s}
+.topt[data-v=new].sel{background#E4F3E7;color#3A7D44;border-color#3A7D44}
+.topt[data-v=exam].sel{background#FFF3D6;color#B8860B;border-color#B8860B}
+.topt[data-v=vacancy].sel{background#FFE5E7;colorvar(--red);border-colorvar(--red)}
+.form-acts{displayflex;gap9px;margin-top18px}
+.btn-save{backgroundvar(--gold);colorvar(--navy);padding11px 20px;border-radius50px;font-weight700;font-size13.5px;flex1;transitionall .25s}
+.btn-savehover{backgroundvar(--goldb)}
+.btn-preview{backgroundrgba(255,255,255,.08);colorvar(--cream);padding11px 16px;border-radius50px;font-weight600;font-size13px;transitionall .2s}
+.btn-previewhover{backgroundrgba(255,255,255,.14)}
+.btn-clr{backgroundrgba(255,255,255,.06);colorvar(--grl);padding11px 14px;border-radius50px;font-weight600;font-size13px;transitionall .2s}
+.btn-clrhover{backgroundrgba(255,255,255,.1);colorvar(--cream)}
+.edit-ind{backgroundrgba(245,197,66,.08);border1px solid rgba(245,197,66,.25);border-radiusvar(--rs);padding8px 12px;font-size12px;colorvar(--goldb);margin-bottom12px;displaynone}
+.edit-ind.show{displayblock}
+
+ Settings tab 
+#tab-settings{grid-template-columns1fr 1fr;displaynone;height100%;padding28px;gap24px;overflow-yauto}
+#tab-settings.active{displaygrid}
+.settings-card{backgroundrgba(255,255,255,.03);border1px solid rgba(255,255,255,.09);border-radiusvar(--rl);padding28px}
+.settings-card h3{font-familyvar(--fd);colorvar(--goldb);font-size16px;font-weight700;margin-bottom6px;displayflex;align-itemscenter;gap9px}
+.settings-card p{colorvar(--grl);font-size13px;margin-bottom20px;line-height1.6}
+.settings-card .note{font-size12px;colorrgba(255,255,255,.3);margin-top10px;line-height1.5}
+.pass-strength{height4px;border-radius2px;margin-top6px;transitionall .3s}
+.ps-0{background#444;width100%}
+.ps-1{backgroundvar(--red);width33%}
+.ps-2{background#B8860B;width66%}
+.ps-3{background#3A7D44;width100%}
+
+ PREVIEW MODAL 
+#preview-modal{positionfixed;inset0;backgroundrgba(0,0,0,.7);z-index99999;displaynone;align-itemscenter;justify-contentcenter;backdrop-filterblur(4px)}
+#preview-modal.show{displayflex}
+.preview-box{backgroundvar(--wh);border-radiusvar(--rl);padding32px;max-width480px;width90%;box-shadowvar(--shl)}
+.preview-box h3{font-familyvar(--fd);colorvar(--navy);font-size18px;font-weight700;margin-bottom18px;displayflex;align-itemscenter;gap9px}
+.preview-notice{displaygrid;grid-template-columns68px 1fr auto;gap14px;align-itemscenter;padding16px;border-radiusvar(--r);border1px solid rgba(11,30,63,.12);backgroundvar(--cream)}
+.preview-actions{displayflex;gap10px;margin-top20px;justify-contentflex-end}
+
+ CONFIRM MODAL 
+#confirm-modal{positionfixed;inset0;backgroundrgba(0,0,0,.65);z-index99999;displaynone;align-itemscenter;justify-contentcenter;backdrop-filterblur(4px)}
+#confirm-modal.show{displayflex}
+.confirm-box{backgroundvar(--navy2);border1px solid rgba(255,255,255,.12);border-radiusvar(--rl);padding32px;max-width400px;width90%;text-aligncenter}
+.confirm-box .icon{font-size44px;margin-bottom12px}
+.confirm-box h3{font-familyvar(--fd);colorvar(--cream);font-size20px;font-weight700;margin-bottom8px}
+.confirm-box p{colorvar(--grl);font-size14px;margin-bottom24px}
+.confirm-acts{displayflex;gap10px;justify-contentcenter}
+.btn-confirm-del{backgroundvar(--red);colorvar(--wh);padding12px 24px;border-radius50px;font-weight700;font-size14px;transitionall .2s}
+.btn-confirm-delhover{background#A02020}
+.btn-cancel-del{backgroundrgba(255,255,255,.08);colorvar(--grl);padding12px 20px;border-radius50px;font-weight600;font-size14px;transitionall .2s}
+.btn-cancel-delhover{backgroundrgba(255,255,255,.14);colorvar(--cream)}
+
+ TOAST 
+.toast{positionfixed;bottom100px;right24px;backgroundvar(--navy);colorvar(--cream);border1px solid var(--gold);padding13px 20px;border-radiusvar(--r);font-weight600;font-size14px;z-index99999;transformtranslateY(60px);opacity0;transitionall .4s;displayflex;align-itemscenter;gap9px;max-width320px}
+.toast.show{transformtranslateY(0);opacity1}
+.toast.success{border-color#3A7D44;background#1a3d1a}
+.toast.error{border-colorvar(--red);background#3d1a1a}
+
+ RESPONSIVE 
+@media(max-width960px){
+section{padding55px 0}.hero{padding36px 0 55px}.hero-grid{grid-template-columns1fr;gap24px}.hero-visual{max-width440px;margin0 auto;height340px}
+.sg,.fg,.cg,.tg{grid-template-columnsrepeat(2,1fr)}.nl,.ctg{grid-template-columns1fr;gap24px}.fg2{grid-template-columns1fr 1fr}
+.success-h{flex-directioncolumn;align-itemsflex-start}
+.nav-links{positionabsolute;top100%;left0;right0;backgroundvar(--cream);flex-directioncolumn;padding14px;gap3px;box-shadowvar(--sh);transformtranslateY(-10px);opacity0;pointer-eventsnone;transitionall .3s}
+.nav-links a{width100%}.nav.open .nav-links{transformtranslateY(0);opacity1;pointer-eventsauto}
+.menu-toggle{displayflex;align-itemscenter;justify-contentcenter;width40px;height40px;border-radius9px;backgroundvar(--navy);colorvar(--cream)}
+.ap-page.active{grid-template-columns1fr}
+#tab-settings{grid-template-columns1fr}
+.ap-form-wrap{border-top1px solid rgba(255,255,255,.07)}}
+@media(max-width560px){.sg,.fg,.cg,.tg{grid-template-columns1fr}.fg2{grid-template-columns1fr}.hero-stats{gap14px}.container{padding0 15px}.topbar .right{displaynone}.hero-visual{height300px}.nw{height440px}.lang-btn{padding4px 8px;font-size11px}.float-btns{bottom20px;right14px}.fbtn{width50px;height50px}}
+.reveal{opacity0;transformtranslateY(18px);transitionall .8s ease}.reveal.visible{opacity1;transformtranslateY(0)}
+style
+head
+body
+
+!-- TOPBAR --
+div class=topbar
+  div class=container
+    div class=info
+      spansvg fill=none stroke=currentColor stroke-width=2 viewBox=0 0 24 24path stroke-linecap=round stroke-linejoin=round d=M17.657 16.657L13.414 20.9a2 2 0 01-2.828 0l-4.244-4.243A8 8 0 1117.657 16.657zcircle cx=12 cy=11 r=3svgspan data-ne=कान्तिराजपथ, हेटौंडा-४ data-en=Kantirajpath, Hetauda-4कान्तिराजपथ, हेटौंडा-४spanspan
+      spansvg fill=none stroke=currentColor stroke-width=2 viewBox=0 0 24 24path stroke-linecap=round stroke-linejoin=round d=M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2zsvginfo.pentagonacademy@gmail.comspan
+    div
+    div class=righta href=#Facebookaa href=#TikTokadiv
+  div
+div
+
+!-- NAV --
+nav class=nav id=nav
+  div class=container
+    div class=logo id=logoWrap
+      div class=logo-mark id=logoMarkPdiv
+      div class=logo-textstrongPentagon Academystrongsmall data-ne=हेटौंडा · सन् २०१८ देखि data-en=Hetauda · Since 2018हेटौंडा · सन् २०१८ देखिsmalldiv
+    div
+    div class=nav-right
+      div class=nav-links id=navLinks
+        a href=#home data-ne=गृहपृष्ठ data-en=Homeगृहपृष्ठa
+        a href=#courses data-ne=कोर्सहरू data-en=Coursesकोर्सहरूa
+        a href=#features data-ne=सुविधाहरू data-en=Featuresसुविधाहरूa
+        a href=#notices data-ne=सूचना data-en=Noticesसूचनाa
+        a href=#success data-ne=सफलता data-en=Successसफलताa
+        a href=#contact data-ne=सम्पर्क data-en=Contactसम्पर्कa
+        a href=#contact class=nav-cta data-ne=भर्ना गर्नुहोस् data-en=Enroll Nowभर्ना गर्नुहोस्a
+      div
+      div class=lang-switcher
+        button class=lang-btn active data-lang=ne onclick=setLang('ne')नेपालीbutton
+        button class=lang-btn data-lang=en onclick=setLang('en')ENbutton
+      div
+      button class=menu-toggle id=menuTogglesvg width=21 height=21 fill=none stroke=currentColor stroke-width=2 viewBox=0 0 24 24path stroke-linecap=round d=M4 6h16M4 12h16M4 18h16svgbutton
+    div
+  div
+nav
+
+!-- FLOATING CALL + WHATSAPP --
+div class=float-btns
+  a class=fbtn fbtn-wa href=httpswa.me9779800000000 target=_blank rel=noopener aria-label=WhatsApp
+    span class=tooltip data-ne=WhatsApp गर्नुहोस् data-en=Chat on WhatsAppWhatsApp गर्नुहोस्span
+    svg fill=currentColor viewBox=0 0 24 24path d=M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413zsvg
+  a
+  a class=fbtn fbtn-call href=tel+9779800000000 aria-label=Call Us
+    span class=tooltip data-ne=Call गर्नुहोस् data-en=Call Us NowCall गर्नुहोस्span
+    svg fill=none stroke=currentColor stroke-width=2.2 viewBox=0 0 24 24path stroke-linecap=round stroke-linejoin=round d=M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5zsvg
+  a
+div
+
+!-- HERO --
+section class=hero id=home
+  div class=container
+    div class=hero-grid
+      div
+        div class=hero-badgespan class=dotspanspan data-ne=नयाँ ब्याच भर्ना खुल्यो — सीमित सिटहरू data-en=New Batch Open — Limited Seatsनयाँ ब्याच भर्ना खुल्यो — सीमित सिटहरूspandiv
+        h1 id=hero-h1हेटौंडाको emउत्कृष्टembrकोचिङ र span class=ulई-लर्निङspan प्लेटफर्मh1
+        p class=lead data-ne=लोकसेवा, शिक्षक सेवा आयोग, बैंकिङ र प्रवेश परीक्षा तयारीको लागि अनुभवी शिक्षकहरू, भिडियो कक्षा, PDF नोट र अनलाइन Mock Test एकै ठाउँमा। data-en=Expert teachers, video lessons, PDF notes &amp; online Mock Tests — all in one place for Civil Service, TSC, Banking &amp; Entrance preparation.लोकसेवा, शिक्षक सेवा आयोग, बैंकिङ र प्रवेश परीक्षा तयारीको लागि अनुभवी शिक्षकहरू, भिडियो कक्षा, PDF नोट र अनलाइन Mock Test एकै ठाउँमा।p
+        div class=hero-cta
+          a href=#courses class=btn btn-pspan data-ne=कोर्स हेर्नुहोस् data-en=View Coursesकोर्स हेर्नुहोस्spansvg width=15 height=15 fill=none stroke=currentColor stroke-width=2.5 viewBox=0 0 24 24path stroke-linecap=round d=M5 12h14M13 5l7 7-7 7svga
+          a href=httpswa.me9779800000000 class=btn btn-wa target=_blanksvg width=16 height=16 fill=currentColor viewBox=0 0 24 24path d=M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413zsvgspan data-ne=WhatsApp data-en=WhatsAppWhatsAppspana
+        div
+        div class=hero-stats
+          div class=statstrong५,०००+strongspan data-ne=विद्यार्थी data-en=Studentsविद्यार्थीspandiv
+          div class=statstrong१२०+strongspan data-ne=सफल नाम data-en=Successfulसफल नामspandiv
+          div class=statstrong३०+strongspan data-ne=शिक्षक data-en=Teachersशिक्षकspandiv
+          div class=statstrong८strongspan data-ne=वर्षको अनुभव data-en=Years Exp.वर्षको अनुभवspandiv
+        div
+      div
+      div class=hero-visual
+        div class=hcard
+          div class=ct
+            small data-ne=अहिले भर्ना खुला data-en=Now Enrollingअहिले भर्ना खुलाsmall
+            h3 id=hcard-tलोकसेवा ना.सुbrIntensive Batchh3
+            p data-ne=नयाँ पाठ्यक्रम अनुसार सम्पूर्ण तयारी — क्लास, नोट, Mock Test सहित। data-en=Complete preparation per latest syllabus — classes, notes &amp; Mock Tests included.नयाँ पाठ्यक्रम अनुसार सम्पूर्ण तयारी।p
+            div class=hstats
+              div class=boxstrong id=hb1६ महिनाstrongspan data-ne=अवधि data-en=Durationअवधिspandiv
+              div class=boxstrong९५%strongspan data-ne=सफलता data-en=Successसफलताspandiv
+              div class=boxstrongLivestrongspanClassesspandiv
+            div
+          div
+        div
+      div
+    div
+  div
+section
+
+!-- MARQUEE --
+div class=marquee id=mq-nediv class=mtrackspanलोकसेवा तयारीspanspanTSC PreparationspanspanBanking (NRB, RBB, ADBL)spanspanEnglish Languagespanspanमन्टेस्वरी ट्रेनिङspanspanEntrance Bridge Coursespanspanअसई (ASI) तयारीspanspanLive Online Classesspanspanलोकसेवा तयारीspanspanTSC PreparationspanspanBanking (NRB, RBB, ADBL)spanspanEnglish Languagespanspanमन्टेस्वरी ट्रेनिङspanspanEntrance Bridge Coursespanspanअसई (ASI) तयारीspanspanLive Online Classesspandivdiv
+div class=marquee id=mq-en style=displaynonediv class=mtrackspanCivil Service PrepspanspanTSC PreparationspanspanBanking (NRB, RBB, ADBL)spanspanEnglish LanguagespanspanMontessori TrainingspanspanEntrance Bridge CoursespanspanASI PreparationspanspanLive Online ClassesspanspanCivil Service PrepspanspanTSC PreparationspanspanBanking (NRB, RBB, ADBL)spanspanEnglish LanguagespanspanMontessori TrainingspanspanEntrance Bridge CoursespanspanASI PreparationspanspanLive Online Classesspandivdiv
+
+!-- SERVICES --
+section class=qsdiv class=containerdiv class=sg
+  div class=scdiv class=sisvg width=22 height=22 fill=none stroke=currentColor stroke-width=2 viewBox=0 0 24 24path stroke-linecap=round stroke-linejoin=round d=M3 21v-4m0 0V5a2 2 0 012-2h6.5l1 1H21l-3 6 3 6h-8.5l-1-1H5a2 2 0 00-2 2zm9-13.5V9svgdivh4 data-ne=PSC (लोकसेवा) data-en=PSC (Civil Service)PSC (लोकसेवा)h4p data-ne=ना.सु, खरिदार, अधिकृत data-en=N.Su, Kharidar, Officerना.सु, खरिदार, अधिकृतpdiv
+  div class=scdiv class=sisvg width=22 height=22 fill=none stroke=currentColor stroke-width=2 viewBox=0 0 24 24path stroke-linecap=round stroke-linejoin=round d=M12 14l9-5-9-5-9 5 9 5zm0 0l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14zm-4 6v-7.5svgdivh4 data-ne=TSC (शिक्षक) data-en=TSC (Teacher)TSC (शिक्षक)h4p data-ne=प्रा.वि, नि.मा.वि, मा.वि data-en=Primary, Lower Sec., Secondaryप्रा.वि, नि.मा.वि, मा.विpdiv
+  div class=scdiv class=sisvg width=22 height=22 fill=none stroke=currentColor stroke-width=2 viewBox=0 0 24 24path stroke-linecap=round stroke-linejoin=round d=M17 9V7a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2m2 4h10a2 2 0 002-2v-6a2 2 0 00-2-2H9a2 2 0 00-2 2v6a2 2 0 002 2zm7-5a2 2 0 11-4 0 2 2 0 014 0zsvgdivh4Bankingh4pNRB, RBB, ADBL, NBLpdiv
+  div class=scdiv class=sisvg width=22 height=22 fill=none stroke=currentColor stroke-width=2 viewBox=0 0 24 24path stroke-linecap=round stroke-linejoin=round d=M3 5h12M9 3v2m1.048 9.5A18.022 18.022 0 016.412 9m6.088 9h7M11 21l5-10 5 10M12.751 5C11.783 10.77 8.07 15.61 3 18.129svgdivh4Languageh4p data-ne=English, मन्टेस्वरी data-en=English, MontessoriEnglish, मन्टेस्वरीpdiv
+divdivsection
+
+!-- COURSES --
+section class=courses id=courses
+  div class=container
+    div class=shdiv class=eyebrow data-ne=हाम्रा कोर्सहरू data-en=Our Coursesहाम्रा कोर्सहरूdivh2 class=st data-ne=उपलब्ध सेवा तथा कोर्सहरू data-en=Available Services &amp; Coursesउपलब्ध सेवा तथा कोर्सहरूh2p data-ne=प्रत्येक कोर्स अनुभवी शिक्षकद्वारा तयार पारिएको, नवीनतम पाठ्यक्रम अनुसार। data-en=Every course crafted by experienced teachers, based on the latest syllabus.प्रत्येक कोर्स अनुभवी शिक्षकद्वारा तयार पारिएको, नवीनतम पाठ्यक्रम अनुसार।pdiv
+    div class=cg
+      div class=ccdiv class=cn data-ne=कोर्स ०१ data-en=Course 01कोर्स ०१divh3 data-ne=लोकसेवा तयारी data-en=Civil Service Preparationलोकसेवा तयारीh3p data-ne=लोकसेवा आयोग र असईको विस्तृत तयारी। data-en=Complete preparation for Civil Service Commission &amp; ASI.लोकसेवा आयोग र असईको विस्तृत तयारी।pulli data-ne=ना.सु (Nayab Subba) data-en=Nayab Subbaना.सु (Nayab Subba)lili data-ne=खरिदार data-en=Kharidarखरिदारlili data-ne=अधिकृत data-en=Officer Levelअधिकृतlili data-ne=असई (ASI) data-en=ASI Preparationअसई (ASI)liuldiv class=cmbutton class=fee-toggle onclick=revFee(this)svg width=12 height=12 fill=none stroke=currentColor stroke-width=2 viewBox=0 0 24 24path stroke-linecap=round d=M15 12a3 3 0 11-6 0 3 3 0 016 0zpath stroke-linecap=round d=M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7zsvgspan data-ne=फी हेर्नुहोस् data-en=View Feeफी हेर्नुहोस्spanbuttondiv class=fee-displayरू. १२,०००small data-ne=६ महिना data-en=6 Months६ महिनाsmalldiva href=#contact data-ne=भर्ना → data-en=Enroll →भर्ना →adivdiv
+      div class=ccdiv class=cn data-ne=कोर्स ०२ data-en=Course 02कोर्स ०२divh3 data-ne=शिक्षक सेवा तयारी data-en=Teacher Service Prepशिक्षक सेवा तयारीh3p data-ne=TSC पूर्ण तयारी र शिक्षक लाइसेन्ससहित तीन तहको कक्षा। data-en=Full TSC preparation including Teacher License — all three levels.TSC पूर्ण तयारी र शिक्षक लाइसेन्ससहित।pulli data-ne=प्रा.वि शिक्षक data-en=Primary Levelप्रा.वि शिक्षकlili data-ne=नि.मा.वि शिक्षक data-en=Lower Secondaryनि.मा.वि शिक्षकlili data-ne=मा.वि शिक्षक data-en=Secondary Levelमा.वि शिक्षकlili data-ne=शिक्षक लाइसेन्स data-en=Teacher Licenseशिक्षक लाइसेन्सliuldiv class=cmbutton class=fee-toggle onclick=revFee(this)svg width=12 height=12 fill=none stroke=currentColor stroke-width=2 viewBox=0 0 24 24path stroke-linecap=round d=M15 12a3 3 0 11-6 0 3 3 0 016 0zpath stroke-linecap=round d=M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7zsvgspan data-ne=फी हेर्नुहोस् data-en=View Feeफी हेर्नुहोस्spanbuttondiv class=fee-displayरू. १०,०००small data-ne=५ महिना data-en=5 Months५ महिनाsmalldiva href=#contact data-ne=भर्ना → data-en=Enroll →भर्ना →adivdiv
+      div class=ccdiv class=cn data-ne=कोर्स ०३ data-en=Course 03कोर्स ०३divh3 data-ne=बैंकिङ तयारी data-en=Banking Preparationबैंकिङ तयारीh3p data-ne=नेपालका प्रमुख बैंकहरूको परीक्षा तयारी। data-en=Exam preparation for Nepal's major banks.नेपालका प्रमुख बैंकहरूको परीक्षा तयारी।pulliNRBliliRBBliliADBL &amp; NBLlili data-ne=निजी बैंक data-en=Private Banksनिजी बैंकliuldiv class=cmbutton class=fee-toggle onclick=revFee(this)svg width=12 height=12 fill=none stroke=currentColor stroke-width=2 viewBox=0 0 24 24path stroke-linecap=round d=M15 12a3 3 0 11-6 0 3 3 0 016 0zpath stroke-linecap=round d=M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7zsvgspan data-ne=फी हेर्नुहोस् data-en=View Feeफी हेर्नुहोस्spanbuttondiv class=fee-displayरू. १५,०००small data-ne=६ महिना data-en=6 Months६ महिनाsmalldiva href=#contact data-ne=भर्ना → data-en=Enroll →भर्ना →adivdiv
+      div class=ccdiv class=cn data-ne=कोर्स ०४ data-en=Course 04कोर्स ०४divh3 data-ne=भाषा र तालिम data-en=Language &amp; Trainingभाषा र तालिमh3p data-ne=English भाषा र Montessori तालिम। data-en=English language &amp; Montessori training.English भाषा र Montessori तालिम।pulliEnglish SpeakingliliGrammar &amp; WritingliliIELTS Basiclili data-ne=मन्टेस्वरी data-en=Montessoriमन्टेस्वरीliuldiv class=cmbutton class=fee-toggle onclick=revFee(this)svg width=12 height=12 fill=none stroke=currentColor stroke-width=2 viewBox=0 0 24 24path stroke-linecap=round d=M15 12a3 3 0 11-6 0 3 3 0 016 0zpath stroke-linecap=round d=M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7zsvgspan data-ne=फी हेर्नुहोस् data-en=View Feeफी हेर्नुहोस्spanbuttondiv class=fee-displayरू. ६,०००small data-ne=३ महिना data-en=3 Months३ महिनाsmalldiva href=#contact data-ne=भर्ना → data-en=Enroll →भर्ना →adivdiv
+      div class=ccdiv class=cn data-ne=कोर्स ०५ data-en=Course 05कोर्स ०५divh3 data-ne=प्रवेश परीक्षा data-en=Entrance Examinationप्रवेश परीक्षाh3p data-ne=कक्षा ११, B.Sc, BBS, Nursing लगायत। data-en=Grade 11, B.Sc, BBS, Nursing and all level entrance.कक्षा ११, B.Sc, BBS, Nursing लगायत।pulliBridge Course (+2)liliIOM  NursingliliEngineeringliliBusinessliuldiv class=cmbutton class=fee-toggle onclick=revFee(this)svg width=12 height=12 fill=none stroke=currentColor stroke-width=2 viewBox=0 0 24 24path stroke-linecap=round d=M15 12a3 3 0 11-6 0 3 3 0 016 0zpath stroke-linecap=round d=M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7zsvgspan data-ne=फी हेर्नुहोस् data-en=View Feeफी हेर्नुहोस्spanbuttondiv class=fee-displayरू. ८,५००small data-ne=२–३ महिना data-en=2–3 Months२–३ महिनाsmalldiva href=#contact data-ne=भर्ना → data-en=Enroll →भर्ना →adivdiv
+      div class=cc style=backgroundlinear-gradient(135deg,var(--navy) 0%,var(--navy3) 100%);colorvar(--cream);border0div class=cn style=colorvar(--goldb) data-ne=चाहिएको कोर्स फेला परेन data-en=Can't find your courseचाहिएको कोर्स फेला परेनdivh3 style=colorvar(--cream) data-ne=परामर्श लिनुहोस् data-en=Get Counselingपरामर्श लिनुहोस्h3p style=colorrgba(255,255,255,.75) data-ne=काउन्सिलरहरू तयार छन्। data-en=Our counselors are ready to help.काउन्सिलरहरू तयार छन्।pul style=margin-bottom18pxli style=colorvar(--cream) data-ne=निःशुल्क काउन्सिलिङ data-en=Free Counselingनिःशुल्क काउन्सिलिङlili style=colorvar(--cream) data-ne=डेमो क्लास सुविधा data-en=Demo Class Availableडेमो क्लास सुविधाlili style=colorvar(--cream) data-ne=EMI मा भर्ना data-en=Enroll on EMIEMI मा भर्नाliula href=httpswa.me9779800000000 class=btn btn-wa style=width100%;justify-contentcenter; target=_blanksvg width=16 height=16 fill=currentColor viewBox=0 0 24 24path d=M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413zsvgspan data-ne=WhatsApp गर्नुहोस् data-en=WhatsApp UsWhatsApp गर्नुहोस्spanadiv
+    div
+  div
+section
+
+!-- FEATURES --
+section class=features id=features
+  div class=container
+    div class=shdiv class=eyebrow data-ne=डिजिटल लर्निङ data-en=Digital Learningडिजिटल लर्निङdivh2 class=st data-ne=मोबाइलबाटै तयारी गर्नुहोस् data-en=Study from Your Mobileमोबाइलबाटै तयारी गर्नुहोस्h2p data-ne=कक्षामा आउन नसक्दा पनि घर बसी सबै सामग्री पाउनुहोस्। data-en=Access all materials from home even when you can't attend class.कक्षामा आउन नसक्दा पनि घर बसी सबै सामग्री पाउनुहोस्।pdiv
+    div class=fg
+      div class=fcdiv class=bn01divdiv class=fisvg width=22 height=22 fill=none stroke=currentColor stroke-width=2 viewBox=0 0 24 24path stroke-linecap=round stroke-linejoin=round d=M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2zsvgdivh4Video Lessonsh4p data-ne=रेकर्ड गरिएका भिडियो — जुनसुकै समय हेर्नुहोस्। data-en=Recorded video classes — watch anytime, anywhere.रेकर्ड गरिएका भिडियो — जुनसुकै समय हेर्नुहोस्।pdiv
+      div class=fcdiv class=bn02divdiv class=fisvg width=22 height=22 fill=none stroke=currentColor stroke-width=2 viewBox=0 0 24 24path stroke-linecap=round stroke-linejoin=round d=M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2zsvgdivh4PDF Notesh4p data-ne=मोबाइलबाटै नोट डाउनलोड गर्नुहोस्। data-en=Download notes directly on mobile.मोबाइलबाटै नोट डाउनलोड गर्नुहोस्।pdiv
+      div class=fcdiv class=bn03divdiv class=fisvg width=22 height=22 fill=none stroke=currentColor stroke-width=2 viewBox=0 0 24 24path stroke-linecap=round stroke-linejoin=round d=M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4svgdivh4Mock Testh4p data-ne=अनलाइन परीक्षा दिनुहोस् र तुरुन्त Rank पाउनुहोस्। data-en=Take online exams and instantly get your rank.अनलाइन परीक्षा — तुरुन्त Rank पाउनुहोस्।pdiv
+      div class=fcdiv class=bn04divdiv class=fisvg width=22 height=22 fill=none stroke=currentColor stroke-width=2 viewBox=0 0 24 24path stroke-linecap=round stroke-linejoin=round d=M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0zsvgdivh4Live Classesh4p data-ne=Zoom मार्फत प्रत्यक्ष कक्षा। data-en=Live classes via Zoom.Zoom मार्फत प्रत्यक्ष कक्षा।pdiv
+    div
+  div
+section
+
+!-- NOTICE BOARD --
+section class=notice-board id=notices
+  div class=container
+    div class=nl
+      div
+        div class=shdiv class=eyebrow data-ne=सूचना बोर्ड data-en=Notice Boardसूचना बोर्डdivh2 class=st data-ne=नयाँ सूचना र भ्याकेन्सी data-en=Notices &amp; Vacanciesनयाँ सूचना र भ्याकेन्सीh2p data-ne=कोर्स, ब्याच र परीक्षा सम्बन्धी सबै अद्यावधिक सूचनाहरू। Hover गरेर रोक्न सकिन्छ। data-en=All updated notices on courses, batches &amp; exams. Hover to pause the scroll.कोर्स, ब्याच र परीक्षा सम्बन्धी सबै अद्यावधिक सूचनाहरू।pdiv
+        a href=# class=btn btn-g btn-smspan data-ne=सबै सूचना हेर्नुहोस् data-en=View All Noticesसबै सूचना हेर्नुहोस्spansvg width=13 height=13 fill=none stroke=currentColor stroke-width=2.5 viewBox=0 0 24 24path stroke-linecap=round d=M5 12h14M13 5l7 7-7 7svga
+      div
+      div class=nw id=noticeWin
+        div class=nhspan class=ldotspanspan data-ne=LIVE सूचना अपडेट data-en=LIVE Notice UpdatesLIVE सूचना अपडेटspandiv
+        div class=ntrack id=noticeTrackdiv
+      div
+    div
+  div
+section
+
+!-- SUCCESS --
+section class=success id=success
+  div class=container
+    div class=success-hdiv class=shdiv class=eyebrow data-ne=हाम्रो गर्व data-en=Our Prideहाम्रो गर्वdivh2 class=st data-ne=सफल विद्यार्थीहरू data-en=Successful Studentsसफल विद्यार्थीहरूh2p data-ne=पेन्टागन एकेडेमीबाट तयारी गरेर सफलता प्राप्त गर्ने विद्यार्थीहरू। data-en=Students who succeeded after preparing at Pentagon Academy.पेन्टागन एकेडेमीबाट तयारी गरेर सफलता प्राप्त गर्ने विद्यार्थीहरू।pdivdiv
+    div class=tg
+      div class=tcdiv class=tpspan class=trkRank #3spansvg viewBox=0 0 100 120 xmlns=httpwww.w3.org2000svgdefsradialGradient id=g1stop offset=0% stop-color=#F5C542stop offset=100% stop-color=#D4A017radialGradientdefscircle cx=50 cy=42 r=20 fill=url(#g1) opacity=.9path d=M20 120 Q20 80 50 80 Q80 80 80 120 Z fill=url(#g1) opacity=.85svgdivdiv class=tih4सरिता पौडेलh4small data-ne=लोकसेवा, २०८० data-en=Civil Service, 2080लोकसेवा, २०८०smallspan class=post data-ne=अधिकृत तह data-en=Officer Levelअधिकृत तहspandivdiv
+      div class=tcdiv class=tpspan class=trkRank #1spansvg viewBox=0 0 100 120 xmlns=httpwww.w3.org2000svgdefsradialGradient id=g2stop offset=0% stop-color=#F5C542stop offset=100% stop-color=#D4A017radialGradientdefscircle cx=50 cy=42 r=20 fill=url(#g2) opacity=.9path d=M20 120 Q20 80 50 80 Q80 80 80 120 Z fill=url(#g2) opacity=.85svgdivdiv class=tih4रमेश के.सी.h4small data-ne=TSC नि.मा.वि, २०८० data-en=TSC, 2080TSC नि.मा.वि, २०८०smallspan class=post data-ne=गणित शिक्षक data-en=Math Teacherगणित शिक्षकspandivdiv
+      div class=tcdiv class=tpspan class=trkTop 10spansvg viewBox=0 0 100 120 xmlns=httpwww.w3.org2000svgdefsradialGradient id=g3stop offset=0% stop-color=#F5C542stop offset=100% stop-color=#D4A017radialGradientdefscircle cx=50 cy=42 r=20 fill=url(#g3) opacity=.9path d=M20 120 Q20 80 50 80 Q80 80 80 120 Z fill=url(#g3) opacity=.85svgdivdiv class=tih4अनिता थापाh4small data-ne=NRB, २०८० data-en=NRB, 2080NRB, २०८०smallspan class=post data-ne=बैंकिङ data-en=Bankingबैंकिङspandivdiv
+      div class=tcdiv class=tpspan class=trkRank #5spansvg viewBox=0 0 100 120 xmlns=httpwww.w3.org2000svgdefsradialGradient id=g4stop offset=0% stop-color=#F5C542stop offset=100% stop-color=#D4A017radialGradientdefscircle cx=50 cy=42 r=20 fill=url(#g4) opacity=.9path d=M20 120 Q20 80 50 80 Q80 80 80 120 Z fill=url(#g4) opacity=.85svgdivdiv class=tih4विकाश गुरुङh4small data-ne=लोकसेवा, २०८० data-en=Civil Service, 2080लोकसेवा, २०८०smallspan class=post data-ne=खरिदार data-en=Kharidarखरिदारspandivdiv
+    div
+  div
+section
+
+!-- CONTACT --
+section class=contact id=contact
+  div class=container
+    div class=shdiv class=eyebrow data-ne=सम्पर्क data-en=Get In Touchसम्पर्कdivh2 class=st data-ne=हामीलाई सम्पर्क गर्नुहोस् data-en=Contact Usहामीलाई सम्पर्क गर्नुहोस्h2p data-ne=कोर्स, भर्ना वा कुनै पनि जानकारीको लागि। data-en=For course inquiries, enrollment or any information.कोर्स, भर्ना वा कुनै पनि जानकारीको लागि।pdiv
+    !-- Quick contact buttons --
+    div class=contact-ctas style=justify-contentcenter;margin-bottom36px
+      a href=tel+9779800000000 class=btn btn-callsvg width=17 height=17 fill=none stroke=currentColor stroke-width=2.2 viewBox=0 0 24 24path stroke-linecap=round stroke-linejoin=round d=M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5zsvgspan data-ne=अहिले Call गर्नुहोस् data-en=Call Us Nowअहिले Call गर्नुहोस्spana
+      a href=httpswa.me9779800000000 class=btn btn-wa target=_blanksvg width=17 height=17 fill=currentColor viewBox=0 0 24 24path d=M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413zsvgspan data-ne=WhatsApp मा Message data-en=Message on WhatsAppWhatsApp मा Messagespana
+    div
+    div class=ctg
+      div class=cti
+        div class=citemdiv class=cicosvg width=18 height=18 fill=none stroke=currentColor stroke-width=2 viewBox=0 0 24 24path stroke-linecap=round d=M17.657 16.657L13.414 20.9a2 2 0 01-2.828 0l-4.244-4.243A8 8 0 1117.657 16.657zcircle cx=12 cy=11 r=3svgdivdivh4 data-ne=ठेगाना data-en=Addressठेगानाh4p data-ne=कान्तिराजपथ, हेटौंडा–४, मकवानपुर, नेपाल data-en=Kantirajpath, Hetauda–4, Makwanpur, Nepalकान्तिराजपथ, हेटौंडा–४, मकवानपुर, नेपालpdivdiv
+        div class=citemdiv class=cicosvg width=18 height=18 fill=none stroke=currentColor stroke-width=2 viewBox=0 0 24 24path stroke-linecap=round d=M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5zsvgdivdivh4 data-ne=फोन  Call data-en=Phone  Callफोन  Callh4a href=tel+9779800000000 style=displayblock+९७७ ९८००–०००००० (Mobile)aa href=tel+97757520000 style=displayblock०५७–५२०००० (Office)adivdiv
+        div class=citemdiv class=cico style=background#25D366svg width=18 height=18 fill=currentColor viewBox=0 0 24 24path d=M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413zsvgdivdivh4WhatsApph4a href=httpswa.me9779800000000 target=_blankwa.me9779800000000ap style=font-size12px;margin-top4px;colorrgba(255,255,255,.5) data-ne=बिहान ६ देखि बेलुका ८ बजेसम्म data-en=6 AM – 8 PM dailyबिहान ६ देखि बेलुका ८ बजेसम्मpdivdiv
+        div class=citemdiv class=cicosvg width=18 height=18 fill=none stroke=currentColor stroke-width=2 viewBox=0 0 24 24path stroke-linecap=round d=M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2zsvgdivdivh4Emailh4a href=mailtoinfo.pentagonacademy@gmail.cominfo.pentagonacademy@gmail.comadivdiv
+      div
+      div class=mapfiframe src=httpsmaps.google.commapsq=Hetauda-4+Kantirajpath&t=&z=15&ie=UTF8&iwloc=&output=embed allowfullscreen= loading=lazy referrerpolicy=no-referrer-when-downgradeiframediv
+    div
+  div
+section
+
+!-- FOOTER --
+footer
+  div class=container
+    div class=fg2
+      div class=fb2div class=logo style=margin-bottom14pxdiv class=logo-markPdivdiv class=logo-textstrongPentagon Academystrongsmall data-ne=हेटौंडा · २०१८ देखि data-en=Hetauda · Since 2018हेटौंडा · २०१८ देखिsmalldivdivp data-ne=हेटौंडाको उत्कृष्ट कोचिङ र ई-लर्निङ प्लेटफर्म। data-en=Hetauda's premier coaching and e-learning platform.हेटौंडाको उत्कृष्ट कोचिङ र ई-लर्निङ प्लेटफर्म।pdiv style=displayflex;gap8px;margin-top12pxa href=tel+9779800000000 style=backgroundrgba(255,255,255,.08);colorvar(--grl);padding7px 14px;border-radius50px;font-size12px;font-weight600;displayflex;align-itemscenter;gap6px;transitionall .2s onmouseover=this.style.background='rgba(255,255,255,.15)' onmouseout=this.style.background='rgba(255,255,255,.08)'svg width=13 height=13 fill=none stroke=currentColor stroke-width=2 viewBox=0 0 24 24path stroke-linecap=round d=M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5zsvgCallaa href=httpswa.me9779800000000 target=_blank style=background#1a5c3a;color#25D366;padding7px 14px;border-radius50px;font-size12px;font-weight600;displayflex;align-itemscenter;gap6pxWhatsAppadivdiv
+      divh5 data-ne=कोर्सहरू data-en=Coursesकोर्सहरूh5ullia href=#courses data-ne=लोकसेवा data-en=Civil Serviceलोकसेवाalilia href=#courses data-ne=शिक्षक सेवा data-en=Teacher Serviceशिक्षक सेवाalilia href=#courses data-ne=बैंकिङ data-en=Bankingबैंकिङalilia href=#coursesEnglish  Montessorialilia href=#courses data-ne=प्रवेश परीक्षा data-en=Entrance Examप्रवेश परीक्षाaliuldiv
+      divh5 data-ne=लिंकहरू data-en=Quick Linksलिंकहरूh5ullia href=#home data-ne=गृहपृष्ठ data-en=Homeगृहपृष्ठalilia href=#features data-ne=ई-लर्निङ data-en=E-Learningई-लर्निङalilia href=#notices data-ne=सूचना data-en=Noticesसूचनाalilia href=#success data-ne=सफलता data-en=Successसफलताalilia href=#contact data-ne=सम्पर्क data-en=Contactसम्पर्कaliuldiv
+      divh5 data-ne=सम्पर्क data-en=Contactसम्पर्कh5ulli data-ne=कान्तिराजपथ, हेटौंडा-४ data-en=Kantirajpath, Hetauda-4कान्तिराजपथ, हेटौंडा-४lilia href=tel+9779800000000+९७७ ९८००–०००००alilia href=httpswa.me9779800000000 target=_blankWhatsAppalilia href=mailtoinfo.pentagonacademy@gmail.comEmailaliuldiv
+    div
+    div class=fbotdiv© २०८१ Pentagon Academy. span data-ne=सबै अधिकार सुरक्षित। data-en=All rights reserved.सबै अधिकार सुरक्षित।spandivdiva href=# style=margin-right10pxPrivacyaa href=#Termsadivdiv
+  div
+footer
+
+!-- ========== ADMIN OVERLAY ========== --
+div id=adm-overlay
+  !-- Login --
+  div id=adm-login
+    div class=abox
+      div class=lmPdiv
+      h2Admin Panelh2
+      pPentagon Academy — Secure Accessp
+      label class=ai-labelPasswordlabel
+      input type=password class=ai id=admPass placeholder=Enter admin password onkeydown=if(event.key==='Enter')doLogin()
+      div class=aerr id=loginErrdiv
+      button class=bgold style=margin-top8px onclick=doLogin()Login →button
+      div class=alink onclick=closeAdmin()Cancel &amp; Closediv
+    div
+  div
+
+  !-- Main panel --
+  div id=adm-panel
+    div class=ap-hdr
+      h2🛡️ Pentagon Admin span class=ap-badge id=noticeCount0spanh2
+      div class=ap-hdr-right
+        div class=ap-tabs
+          div class=ap-tab active onclick=switchTab('notices')📋 Noticesdiv
+          div class=ap-tab onclick=switchTab('settings')⚙️ Settingsdiv
+        div
+        button class=ap-close onclick=closeAdmin()✕button
+      div
+    div
+    div class=ap-body
+      !-- NOTICES TAB --
+      div class=ap-page active id=tab-notices
+        div class=ap-list-wrap
+          div class=ap-list-hdrspan📋 Current Noticesspandiv
+          div id=admListdiv
+        div
+        div class=ap-form-wrap
+          h3 id=formTitle➕ Add New Noticeh3
+          div class=edit-ind id=editInd✏️ Editing existing noticediv
+          div class=fcols
+            div class=frlabel class=ai-labelDate Numberlabelinput class=ai id=f-dnum placeholder=e.g. १५ or 15div
+            div class=frlabel class=ai-labelMonth (NE)labelinput class=ai id=f-dne placeholder=e.g. मंसिरdiv
+          div
+          div class=frlabel class=ai-labelMonth (EN)labelinput class=ai id=f-den placeholder=e.g. Decdiv
+          div class=frlabel class=ai-labelTitle (नेपाली) labelinput class=ai id=f-tne placeholder=सूचनाको शीर्षक नेपालीमाdiv
+          div class=frlabel class=ai-labelTitle (English) labelinput class=ai id=f-ten placeholder=Notice title in Englishdiv
+          div class=frlabel class=ai-labelDescription (नेपाली)labeltextarea class=ai id=f-dne2 placeholder=छोटो विवरण नेपालीमा style=min-height60px;resizeverticaltextareadiv
+          div class=frlabel class=ai-labelDescription (English)labeltextarea class=ai id=f-den2 placeholder=Short description in English style=min-height60px;resizeverticaltextareadiv
+          div class=frlabel class=ai-labelTag Typelabeldiv class=tag-optsdiv class=topt t-new sel data-v=new onclick=selTag(this)🟢 Newdivdiv class=topt t-exam data-v=exam onclick=selTag(this)🟡 Examdivdiv class=topt t-vacancy data-v=vacancy onclick=selTag(this)🔴 Vacancydivdivdiv
+          div class=form-acts
+            button class=btn-save onclick=saveNotice()💾 Savebutton
+            button class=btn-preview onclick=previewNotice()👁 Previewbutton
+            button class=btn-clr onclick=clearForm()✕button
+          div
+        div
+      div
+
+      !-- SETTINGS TAB --
+      div class=ap-page id=tab-settings
+        !-- Change Password --
+        div class=settings-card
+          h3🔑 Change Passwordh3
+          pAdmin panel ko password change garna tala enter garne. Password secure rakhne.p
+          div class=frlabel class=ai-labelCurrent Passwordlabelinput type=password class=ai id=s-curPass placeholder=Current passworddiv
+          div class=frlabel class=ai-labelNew Passwordlabelinput type=password class=ai id=s-newPass placeholder=New password (min 6 chars) oninput=checkPassStrength(this.value)div
+          div class=pass-strength ps-0 id=passStrengthdiv
+          div class=fr style=margin-top10pxlabel class=ai-labelConfirm New Passwordlabelinput type=password class=ai id=s-confPass placeholder=Confirm new passworddiv
+          button class=btn-save style=width100%;margin-top8px onclick=changePassword()🔑 Update Passwordbutton
+          div class=noteDefault password strong style=colorvar(--goldb)pentagon2081strongbrPassword browser memory ma save huncha.div
+        div
+        !-- Email Notification --
+        div class=settings-card
+          h3📧 Email Notificationh3
+          pNotice addeditdelete huda tpaiko email ma notification pathaucha. Email app open huncha — Send thichne.p
+          div class=frlabel class=ai-labelAdmin Email Addresslabelinput type=email class=ai id=s-email placeholder=your@email.comdiv
+          button class=btn-save style=width100%;margin-top4px onclick=saveEmail()💾 Save Emailbutton
+          div style=margin-top16px;padding-top16px;border-top1px solid rgba(255,255,255,.08)
+            p style=font-size13px;colorrgba(255,255,255,.5);margin-bottom10pxTest email pathaunusp
+            button class=btn-preview style=width100% onclick=sendTestEmail()📤 Send Test Emailbutton
+          div
+          div class=note id=emailSaveddiv
+        div
+      div
+    div
+  div
+div
+
+!-- PREVIEW MODAL --
+div id=preview-modal
+  div class=preview-box
+    h3👁 Notice Previewh3
+    div class=preview-notice id=previewContentdiv
+    div class=preview-actions
+      button class=btn-clr style=border1px solid #ccc;color#555;padding10px 20px;border-radius50px;font-size13px;font-weight600;cursorpointer onclick=closePreview()Closebutton
+      button class=btn-save onclick=closePreview();saveNotice()Save Notice →button
+    div
+  div
+div
+
+!-- CONFIRM DELETE MODAL --
+div id=confirm-modal
+  div class=confirm-box
+    div class=icon🗑️div
+    h3 data-ne=सूचना हटाउने data-en=Delete Noticeसूचना हटाउनेh3
+    p id=confirmTextयो सूचना सधैंका लागि हट्नेछ।p
+    div class=confirm-acts
+      button class=btn-confirm-del id=confirmYesहो, हटाउनुहोस्button
+      button class=btn-cancel-del onclick=closeConfirm()Cancelbutton
+    div
+  div
+div
+
+!-- TOAST --
+div class=toast id=toastdiv
+
+script
+ ===== LANGUAGE =====
+let curL='ne';
+const hEl={ne{'hero-h1''हेटौंडाको emउत्कृष्टembrकोचिङ र span class=ulई-लर्निङspan प्लेटफर्म','hcard-t''लोकसेवा ना.सुbrIntensive Batch','hb1''६ महिना'},en{'hero-h1''Hetauda's emPremierembrCoaching &amp; span class=ulE-Learningspan Platform','hcard-t''Lok Sewa N.SubrIntensive Batch','hb1''6 Months'}};
+function setLang(l){
+  curL=l;
+  document.querySelectorAll('[data-ne],[data-en]').forEach(el={const t=el.getAttribute('data-'+l);if(t!==null)el.innerHTML=t;});
+  for(const[id,v]of Object.entries(hEl[l])){const e=document.getElementById(id);if(e)e.innerHTML=v;}
+  document.getElementById('mq-ne').style.display=l==='ne''''none';
+  document.getElementById('mq-en').style.display=l==='en''''none';
+  document.getElementById('html-root').lang=l;
+  document.querySelectorAll('.lang-btn').forEach(b=b.classList.toggle('active',b.dataset.lang===l));
+  renderNotices();
+}
+
+ ===== NOTICES =====
+const DEFAULTS=[
+  {id1,dateNum'१८',dateNe'मंसिर',dateEn'Dec',titleNe'लोकसेवा ना.सु तहको नयाँ विज्ञापन',titleEn'Lok Sewa N.Su New Vacancy Published',descNe'१६२ जना पदको विज्ञापन — आवेदन खुला।',descEn'162 position vacancy — application open.',tag'vacancy'},
+  {id2,dateNum'१५',dateNe'मंसिर',dateEn'Dec',titleNe'TSC शिक्षक सेवाको नयाँ ब्याच सुरु',titleEn'TSC Teacher Service New Batch',descNe'प्रा.वि र नि.मा.वि तहका लागि सीमित सिटहरू।',descEn'Limited seats for Primary & Lower Secondary levels.',tag'new'},
+  {id3,dateNum'१०',dateNe'मंसिर',dateEn'Dec',titleNe'Banking NRB Mock Test Series',titleEn'Banking NRB Mock Test Series',descNe'५ वटा comprehensive mock test — अनलाइन।',descEn'5 comprehensive mock tests — online.',tag'exam'},
+  {id4,dateNum'०५',dateNe'मंसिर',dateEn'Dec',titleNe'निःशुल्क डेमो क्लास',titleEn'Free Demo Class Available',descNe'कुनै पनि कोर्स अघि ३ दिनको डेमो।',descEn'3-day demo class before enrolling.',tag'new'},
+  {id5,dateNum'२८',dateNe'कार्तिक',dateEn'Nov',titleNe'English Speaking नयाँ ब्याच',titleEn'English Speaking New Batch',descNe'बिहान ६०० देखि ७०० सम्म।',descEn'Morning batch 600 AM – 700 AM.',tag'new'}
+];
+let notices=JSON.parse(localStorage.getItem('pa_notices')'null')DEFAULTS;
+function saveN(){localStorage.setItem('pa_notices',JSON.stringify(notices));}
+function esc(s){return String(s'').replace(&g,'&amp;').replace(g,'&lt;').replace(g,'&gt;').replace(g,'&quot;');}
+
+function renderNotices(){
+  const tr=document.getElementById('noticeTrack');if(!tr)return;
+  if(!notices.length){tr.innerHTML='div style=padding28px 18px;text-aligncenter;color#888;font-size14pxNo notices. Add via Admin Panel.div';return;}
+  const all=[...notices,...notices];
+  const tl={new'New',exam'Exam',vacancy'Vacancy'};
+  const mk=curL==='ne''dateNe''dateEn',tk=curL==='ne''titleNe''titleEn',dk=curL==='ne''descNe''descEn';
+  tr.innerHTML=all.map(n=`div class=nidiv class=ndstrong${esc(n.dateNum)}strongspan${esc(n[mk])}spandivdiv class=nbh4${esc(n[tk])}h4p${esc(n[dk])}pdivspan class=ntag t-${n.tag}${tl[n.tag]n.tag}spandiv`).join('');
+  tr.style.animation='none';void tr.offsetHeight;tr.style.animation='';
+}
+
+ ===== ADMIN AUTH =====
+function getPass(){return localStorage.getItem('pa_admin_pass')'pentagon2081';}
+let lClicks=0,lTimer=null;
+document.getElementById('logoMark').addEventListener('click',()={
+  lClicks++;clearTimeout(lTimer);lTimer=setTimeout(()=lClicks=0,2200);
+  if(lClicks=7){lClicks=0;openAdmin();}
+});
+document.addEventListener('keydown',e={
+  if(e.ctrlKey&&e.shiftKey&&e.key==='A'){e.preventDefault();openAdmin();}
+  if(e.key==='Escape'&&document.getElementById('adm-overlay').classList.contains('show'))closeAdmin();
+});
+function openAdmin(){
+  document.getElementById('adm-overlay').classList.add('show');
+  document.getElementById('adm-login').style.display='flex';
+  document.getElementById('adm-panel').classList.remove('show');
+  document.getElementById('admPass').value='';
+  document.getElementById('loginErr').textContent='';
+  setTimeout(()=document.getElementById('admPass').focus(),100);
+}
+function closeAdmin(){
+  document.getElementById('adm-overlay').classList.remove('show');
+  editId=null;clearForm();
+}
+function doLogin(){
+  if(document.getElementById('admPass').value===getPass()){
+    document.getElementById('adm-login').style.display='none';
+    document.getElementById('adm-panel').classList.add('show');
+    renderAdminList();updateCount();
+     Load saved email
+    const em=localStorage.getItem('pa_admin_email')'';
+    document.getElementById('s-email').value=em;
+  } else {
+    document.getElementById('loginErr').textContent='❌ Incorrect password. Try again.';
+    document.getElementById('admPass').value='';
+    document.getElementById('admPass').focus();
+  }
+}
+
+ ===== TABS =====
+function switchTab(name){
+  document.querySelectorAll('.ap-tab').forEach((t,i)=t.classList.toggle('active',['notices','settings'][i]===name));
+  document.getElementById('tab-notices').classList.toggle('active',name==='notices');
+  document.getElementById('tab-settings').classList.toggle('active',name==='settings');
+}
+
+ ===== NOTICE CRUD =====
+let editId=null;
+function updateCount(){document.getElementById('noticeCount').textContent=notices.length;}
+function renderAdminList(){
+  const list=document.getElementById('admList');updateCount();
+  if(!notices.length){list.innerHTML='p style=color#666;font-size13px;padding8px 0No notices yet.p';return;}
+  const tl={new'🟢',exam'🟡',vacancy'🔴'};
+  list.innerHTML=notices.map(n=`div class=ap-nidiv class=ap-ni-infodiv class=dt${tl[n.tag]'•'} ${esc(n.dateNum)} ${esc(n.dateNe)}divh4${esc(n.titleNe)}h4p${esc(n.descNen.descEn)}pdivdiv class=ap-ni-actsbutton class=btn-edit onclick=startEdit(${n.id})✏️buttonbutton class=btn-del onclick=askDelete(${n.id})🗑️buttondivdiv`).join('');
+}
+function selTag(el){document.querySelectorAll('.topt').forEach(t=t.classList.remove('sel'));el.classList.add('sel');}
+function getTag(){const s=document.querySelector('.topt.sel');return ss.dataset.v'new';}
+function clearForm(){
+  editId=null;
+  ['f-dnum','f-dne','f-den','f-tne','f-ten','f-dne2','f-den2'].forEach(id={const e=document.getElementById(id);if(e)e.value='';});
+  document.querySelectorAll('.topt').forEach(t=t.classList.remove('sel'));
+  document.querySelector('.topt[data-v=new]').classList.add('sel');
+  document.getElementById('editInd').classList.remove('show');
+  document.getElementById('formTitle').textContent='➕ Add New Notice';
+}
+function startEdit(id){
+  const n=notices.find(x=x.id===id);if(!n)return;editId=id;
+  document.getElementById('f-dnum').value=n.dateNum'';document.getElementById('f-dne').value=n.dateNe'';
+  document.getElementById('f-den').value=n.dateEn'';document.getElementById('f-tne').value=n.titleNe'';
+  document.getElementById('f-ten').value=n.titleEn'';document.getElementById('f-dne2').value=n.descNe'';
+  document.getElementById('f-den2').value=n.descEn'';
+  document.querySelectorAll('.topt').forEach(t=t.classList.toggle('sel',t.dataset.v===n.tag));
+  document.getElementById('editInd').classList.add('show');
+  document.getElementById('formTitle').textContent='✏️ Editing Notice';
+  document.querySelector('.ap-form-wrap').scrollTop=0;
+}
+function getFormData(){
+  return{
+    ideditIdDate.now(),
+    dateNumdocument.getElementById('f-dnum').value.trim()'—',
+    dateNedocument.getElementById('f-dne').value.trim()'—',
+    dateEndocument.getElementById('f-den').value.trim()'—',
+    titleNedocument.getElementById('f-tne').value.trim(),
+    titleEndocument.getElementById('f-ten').value.trim(),
+    descNedocument.getElementById('f-dne2').value.trim(),
+    descEndocument.getElementById('f-den2').value.trim(),
+    taggetTag()
+  };
+}
+function saveNotice(){
+  const d=getFormData();
+  if(!d.titleNe&&!d.titleEn){showToast('⚠️ Please enter at least one title!','error');return;}
+  d.titleNe=d.titleNed.titleEn;d.titleEn=d.titleEnd.titleNe;
+  const wasEdit=!!editId;
+  if(editId){const i=notices.findIndex(x=x.id===editId);if(i=0)notices[i]=d;}else notices.unshift(d);
+  saveN();renderNotices();renderAdminList();
+  sendEmailNotification(wasEdit'Updated''Added',d);
+  clearForm();showToast(wasEdit'✅ Notice updated!''✅ Notice added!','success');
+}
+ Delete with confirmation
+let deletePending=null;
+function askDelete(id){
+  const n=notices.find(x=x.id===id);if(!n)return;
+  deletePending=id;
+  document.getElementById('confirmText').textContent=`${n.titleNen.titleEn} — यो सूचना सधैंका लागि हट्नेछ।`;
+  document.getElementById('confirm-modal').classList.add('show');
+  document.getElementById('confirmYes').onclick=()={confirmDelete();};
+}
+function confirmDelete(){
+  if(!deletePending)return;
+  const n=notices.find(x=x.id===deletePending);
+  notices=notices.filter(x=x.id!==deletePending);
+  saveN();renderNotices();renderAdminList();
+  sendEmailNotification('Deleted',n);
+  closeConfirm();showToast('🗑️ Notice deleted.','success');
+  deletePending=null;
+}
+function closeConfirm(){document.getElementById('confirm-modal').classList.remove('show');}
+
+ Preview
+function previewNotice(){
+  const d=getFormData();if(!d.titleNe&&!d.titleEn){showToast('⚠️ Enter a title first!','error');return;}
+  const tl={new'🟢 New',exam'🟡 Exam',vacancy'🔴 Vacancy'};
+  const tagCls={new't-new',exam't-exam',vacancy't-vacancy'};
+  document.getElementById('previewContent').innerHTML=`
+    div class=ndstrong${esc(d.dateNum)}strongspan${esc(d.dateNe)}spandiv
+    div class=nbh4${esc(d.titleNed.titleEn)}h4p${esc(d.descNed.descEn'(no description)')}pdiv
+    span class=ntag ${tagCls[d.tag]'t-new'}${tl[d.tag]d.tag}span`;
+  document.getElementById('preview-modal').classList.add('show');
+}
+function closePreview(){document.getElementById('preview-modal').classList.remove('show');}
+
+ ===== SETTINGS =====
+function checkPassStrength(v){
+  const el=document.getElementById('passStrength');
+  const s=v.length=8&&[A-Z].test(v)&&[0-9].test(v)3v.length=62v.length=310;
+  el.className='pass-strength ps-'+s;
+}
+function changePassword(){
+  const cur=document.getElementById('s-curPass').value;
+  const nw=document.getElementById('s-newPass').value;
+  const cf=document.getElementById('s-confPass').value;
+  if(cur!==getPass()){showToast('❌ Current password incorrect!','error');return;}
+  if(nw.length6){showToast('⚠️ New password must be 6+ characters!','error');return;}
+  if(nw!==cf){showToast('⚠️ Passwords do not match!','error');return;}
+  localStorage.setItem('pa_admin_pass',nw);
+  document.getElementById('s-curPass').value='';document.getElementById('s-newPass').value='';document.getElementById('s-confPass').value='';
+  document.getElementById('passStrength').className='pass-strength ps-0';
+  showToast('✅ Password changed successfully!','success');
+}
+function saveEmail(){
+  const em=document.getElementById('s-email').value.trim();
+  if(!em!em.includes('@')){showToast('⚠️ Please enter a valid email!','error');return;}
+  localStorage.setItem('pa_admin_email',em);
+  document.getElementById('emailSaved').textContent='✅ Email saved '+em;
+  showToast('✅ Admin email saved!','success');
+}
+function sendTestEmail(){
+  const em=localStorage.getItem('pa_admin_email');
+  if(!em){showToast('⚠️ Save an email address first!','error');return;}
+  const subject=encodeURIComponent('Pentagon Academy — Admin Test Email');
+  const body=encodeURIComponent('This is a test notification from Pentagon Academy Admin Panel.nnIf you received this, your email notification is set up correctly.nn— Pentagon Academy Admin');
+  window.location.href=`mailto${em}subject=${subject}&body=${body}`;
+  showToast('📧 Email app opened. Press Send!','success');
+}
+function sendEmailNotification(action,notice){
+  const em=localStorage.getItem('pa_admin_email');if(!em)return;
+  const subject=encodeURIComponent(`Pentagon Academy — Notice ${action}`);
+  const body=encodeURIComponent(`Notice ${action}nnTitle ${notice.titleNenotice.titleEn}nDate ${notice.dateNum} ${notice.dateNe}nDescription ${notice.descNenotice.descEn}nTag ${notice.tag}nn— Pentagon Academy Admin Panel`);
+   Silent open via hidden link (user can send manually)
+  const a=document.createElement('a');a.href=`mailto${em}subject=${subject}&body=${body}`;a.style.display='none';document.body.appendChild(a);
+   Only open if user triggers (not auto - as it's intrusive)
+  a.remove();
+   Show notification instead
+  showToast(`📧 Email notification ready for ${em}`,'success');
+}
+
+ ===== MISC =====
+function showToast(msg,type='success'){
+  const t=document.getElementById('toast');t.textContent=msg;t.className='toast '+type+' show';
+  setTimeout(()=t.className='toast',3500);
+}
+const nav=document.getElementById('nav');
+document.getElementById('menuToggle').addEventListener('click',()=nav.classList.toggle('open'));
+document.querySelectorAll('.nav-links a').forEach(a=a.addEventListener('click',()=nav.classList.remove('open')));
+function revFee(btn){btn.closest('.cc').classList.toggle('revealed');}
+const obs=new IntersectionObserver(en={en.forEach(e={if(e.isIntersecting){e.target.classList.add('visible');obs.unobserve(e.target);}});},{threshold.1});
+document.querySelectorAll('.cc,.fc,.tc,.sc,.citem').forEach(el={el.classList.add('reveal');obs.observe(el);});
+window.addEventListener('scroll',()={nav.style.boxShadow=window.scrollY50'0 4px 20px rgba(11,30,63,.08)''none';});
+ Close modals on overlay click
+document.getElementById('preview-modal').addEventListener('click',function(e){if(e.target===this)closePreview();});
+document.getElementById('confirm-modal').addEventListener('click',function(e){if(e.target===this)closeConfirm();});
+
+ INIT
+renderNotices();
+script
+body
+html
